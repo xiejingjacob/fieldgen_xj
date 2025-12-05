@@ -1,0 +1,35 @@
+# Configuration file for curve generation
+# Specify the type of curve generation and input file paths
+
+# Generate random sample points
+generate_points:
+  urdf_path: /mnt/d/eraser_299_5/G1_URDF_120s/urdf/G1/G1_120s.urdf
+  fps: 10
+  hand: right
+  n: 1000 # Number of random sample points
+  thetas: 0.1,0.05,0.0
+  periods: 10,12,15
+  dt: 0.05
+  generate_points_curve_type: zorder
+
+# Generate trajectories betweem random sample points and an end point
+generate_trajectory:
+  trajectory_curve_type: cone # Options: bezier, cone
+  output_path: /mnt/d/Glue_test_2/generated_data
+  chunk_size: 35
+  beta: 0.0025
+  endpoint_random_radius: 0.1
+  multiplier: 10
+  reward_target_min: 0.0
+  reward_target_max: 1.0
+  reward: false
+  visualize: false
+
+tasks:
+  pick0:
+    path: /mnt/d/Glue_test_2
+    max_trajectories: null
+  # pick1:
+  #   path: /path/to/episode/episode1
+  #   max_trajectories: null
+    

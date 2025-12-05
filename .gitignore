@@ -45,3 +45,7 @@ videos/
 outputs/
 reward*.yaml
 /tests
+data_logs
+*.txt
+*.pdf
+*.jpg
